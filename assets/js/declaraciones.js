@@ -279,6 +279,16 @@ const newsData = [
     dateDisplay: "17 sept 2026",
     image: "./assets/img/ncyt_icono_b_comb.png",
     link: "./notas/declaracioon_virginia_aparicio.html"
+  },
+  {
+    id: 28,
+    title: "Hostigamiento contra el Dr. Agustín Salvia",
+    description: "La Agrupación Naranja de Ciencia y Tecnología repudia enérgicamente el hostigamiento contra el Dr. Agustín Salvia, investigador del CONICET y docente de la UCA</strong>, a partir de la publicación de los resultados de la medición de la pobreza del Observatorio de la Deuda Social Argentina (ODSA).",
+    tag: "URGENTE • PERSECUCIÓN POLÍTICA",
+    date: "2026-12-7",
+    dateDisplay: "7 dec 2026",
+    image: "./assets/img/ncyt_icono_b_comb.png",
+    link: "./notas/decla_agustin_salvia.html"
   }
 ];
 
